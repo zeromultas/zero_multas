@@ -5,6 +5,7 @@ export interface LessonItem {
   duration: string;
   summary: string;
   videoUrl?: string;
+  posterUrl?: string;
   sections: Array<{
     heading: string;
     body: string;
