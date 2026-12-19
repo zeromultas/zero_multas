@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1A88E5"/>
+      <stop offset="100%" stop-color="#0D5EA8"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="256" y1="88" x2="256" y2="424" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E4F1FF"/>
+    </linearGradient>
+  </defs>
+  <!-- Shield -->
+  <path d="M256 84L396 138V246C396 336 336 404 256 432C176 404 116 336 116 246V138L256 84Z" fill="url(#shield)"/>
+  <!-- Road inside shield -->
+  <path d="M236 172H276L318 358H194L236 172Z" fill="#1479D1"/>
+  <!-- Road dashed center line -->
+  <rect x="251" y="190" width="10" height="26" rx="5" fill="#FFFFFF"/>
+  <rect x="250" y="232" width="12" height="32" rx="6" fill="#FFFFFF"/>
+  <rect x="249" y="280" width="14" height="38" rx="7" fill="#FFFFFF"/>
+  <!-- Green check badge -->
+  <circle cx="354" cy="346" r="56" fill="#159947" stroke="#FFFFFF" stroke-width="10"/>
+  <path d="M330 346L347 363L380 329" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
