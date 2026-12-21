@@ -295,6 +295,10 @@ export interface AppSettings {
     organType: OrganType;
     url: string;
   }>;
+  ipvaUnlocked?: boolean;
+  ipvaSelectedUf?: string;
+  ipvaCompletedLessons?: string[];
+  ipvaAnnualChecklist?: string[];
 }
 
 export type AppTab = 'inicio' | 'nova_analise' | 'meus_casos' | 'aprenda' | 'mais';
@@ -306,6 +310,7 @@ export type ActiveScreen =
   | { kind: 'indicar_condutor' }
   | { kind: 'ppd' }
   | { kind: 'blindagem_pontos' }
+  | { kind: 'ipva_menor' }
   | { kind: 'lesson_detail'; lessonId: string }
   | { kind: 'pessoas_veiculos' }
   | { kind: 'bonus_hub' }

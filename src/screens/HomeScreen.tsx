@@ -10,6 +10,7 @@ import {
   Clock,
   PlayCircle,
   Info,
+  Percent,
 } from 'lucide-react';
 import type { ActiveScreen, CaseRecord } from '../types';
 import { BrandLogo, DeadlineBadge } from '../components/BrandLogo';
@@ -226,6 +227,31 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
             );
           })}
         </div>
+
+        {/* Módulo IPVA Menor Todo Ano (destaque largura total) */}
+        <button
+          type="button"
+          onClick={() => onNavigate({ kind: 'ipva_menor' })}
+          className="w-full zm-card p-4 text-left border-emerald-200 bg-gradient-to-r from-emerald-50/90 to-[#F2F9FF] hover:border-[#159947] active:scale-[0.99] transition flex items-center justify-between gap-3"
+        >
+          <div className="flex items-center gap-3.5 min-w-0">
+            <div className="w-11 h-11 rounded-2xl bg-[#159947] text-white flex items-center justify-center shrink-0 shadow-xs">
+              <Percent className="w-5 h-5" />
+            </div>
+            <div className="min-w-0">
+              <span className="inline-block text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-emerald-100 text-[#159947]">
+                Novo módulo • 20% a 40% menor
+              </span>
+              <div className="font-display font-bold text-sm text-[#0B2A4A] mt-0.5">
+                IPVA Menor Todo Ano
+              </div>
+              <div className="text-xs text-[#5B7183] mt-0.5 leading-snug">
+                Calculadora, passo a passo por estado e 3 aulas práticas.
+              </div>
+            </div>
+          </div>
+          <ArrowRight className="w-5 h-5 text-[#159947] shrink-0" />
+        </button>
       </section>
 
       {/* Discreet deadline reminder */}

@@ -28,6 +28,7 @@ import {
   PointsShieldScreen,
   PpdStrategyScreen,
 } from './screens/ModulesScreen';
+import { IpvaMenorScreen } from './screens/IpvaMenorScreen';
 import {
   BonusDespachanteScreen,
   BonusEconomiaScreen,
@@ -173,7 +174,8 @@ export default function App() {
           : screen.kind === 'onde_protocolar' ||
               screen.kind === 'indicar_condutor' ||
               screen.kind === 'ppd' ||
-              screen.kind === 'blindagem_pontos'
+              screen.kind === 'blindagem_pontos' ||
+              screen.kind === 'ipva_menor'
             ? 'inicio'
             : 'mais';
 
@@ -327,6 +329,16 @@ export default function App() {
             onToggleReminder={handleToggleReminder}
             onBack={() => setScreen({ kind: 'tab', tab: 'inicio' })}
             onStartAnalysis={() => void startNewAnalysis('self')}
+          />
+        );
+      case 'ipva_menor':
+        return (
+          <IpvaMenorScreen
+            settings={settings}
+            onSaveSettings={handleSaveSettings}
+            onAddReminder={handleAddReminder}
+            onBack={() => setScreen({ kind: 'tab', tab: 'inicio' })}
+            onStartNewAnalysis={() => void startNewAnalysis('self')}
           />
         );
       case 'lesson_detail': {
