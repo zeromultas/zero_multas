@@ -299,6 +299,18 @@ export interface AppSettings {
   ipvaSelectedUf?: string;
   ipvaCompletedLessons?: string[];
   ipvaAnnualChecklist?: string[];
+  financingCompletedLessons?: string[];
+  financingMonthlyChecklist?: string[];
+  financingPlan?: {
+    installmentAmount: string;
+    remainingMonths: number;
+    extraMonthly: string;
+    monthlyRatePct: string;
+    monthsCut: number;
+    estimatedSavings: number;
+    monthsCompleted: number;
+    savedAt: string;
+  };
 }
 
 export type AppTab = 'inicio' | 'nova_analise' | 'meus_casos' | 'aprenda' | 'mais';
@@ -311,6 +323,7 @@ export type ActiveScreen =
   | { kind: 'ppd' }
   | { kind: 'blindagem_pontos' }
   | { kind: 'ipva_menor' }
+  | { kind: 'financiamento' }
   | { kind: 'lesson_detail'; lessonId: string }
   | { kind: 'pessoas_veiculos' }
   | { kind: 'bonus_hub' }

@@ -29,6 +29,7 @@ import {
   PpdStrategyScreen,
 } from './screens/ModulesScreen';
 import { IpvaMenorScreen } from './screens/IpvaMenorScreen';
+import { FinanciamentoScreen } from './screens/FinanciamentoScreen';
 import {
   BonusDespachanteScreen,
   BonusEconomiaScreen,
@@ -175,7 +176,8 @@ export default function App() {
               screen.kind === 'indicar_condutor' ||
               screen.kind === 'ppd' ||
               screen.kind === 'blindagem_pontos' ||
-              screen.kind === 'ipva_menor'
+              screen.kind === 'ipva_menor' ||
+              screen.kind === 'financiamento'
             ? 'inicio'
             : 'mais';
 
@@ -339,6 +341,14 @@ export default function App() {
             onAddReminder={handleAddReminder}
             onBack={() => setScreen({ kind: 'tab', tab: 'inicio' })}
             onStartNewAnalysis={() => void startNewAnalysis('self')}
+          />
+        );
+      case 'financiamento':
+        return (
+          <FinanciamentoScreen
+            settings={settings}
+            onSaveSettings={handleSaveSettings}
+            onBack={() => setScreen({ kind: 'tab', tab: 'inicio' })}
           />
         );
       case 'lesson_detail': {

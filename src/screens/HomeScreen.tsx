@@ -11,6 +11,7 @@ import {
   PlayCircle,
   Info,
   Percent,
+  TrendingDown,
 } from 'lucide-react';
 import type { ActiveScreen, CaseRecord } from '../types';
 import { BrandLogo, DeadlineBadge } from '../components/BrandLogo';
@@ -251,6 +252,31 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
             </div>
           </div>
           <ArrowRight className="w-5 h-5 text-[#159947] shrink-0" />
+        </button>
+
+        {/* Módulo Redução de Financiamento em Casa */}
+        <button
+          type="button"
+          onClick={() => onNavigate({ kind: 'financiamento' })}
+          className="w-full zm-card p-4 text-left border-[#B8DAFA] bg-gradient-to-r from-[#EEF6FF] to-[#F7FBFF] hover:border-[#1479D1] active:scale-[0.99] transition flex items-center justify-between gap-3"
+        >
+          <div className="flex items-center gap-3.5 min-w-0">
+            <div className="w-11 h-11 rounded-2xl bg-[#1479D1] text-white flex items-center justify-center shrink-0 shadow-xs">
+              <TrendingDown className="w-5 h-5" />
+            </div>
+            <div className="min-w-0">
+              <span className="inline-block text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-[#DCEEFF] text-[#1479D1]">
+                Novo módulo • Corte juros e meses
+              </span>
+              <div className="font-display font-bold text-sm text-[#0B2A4A] mt-0.5">
+                Redução de Financiamento em Casa
+              </div>
+              <div className="text-xs text-[#5B7183] mt-0.5 leading-snug">
+                Calculadora de amortização, comprovantes e 3 aulas práticas.
+              </div>
+            </div>
+          </div>
+          <ArrowRight className="w-5 h-5 text-[#1479D1] shrink-0" />
         </button>
       </section>
 
